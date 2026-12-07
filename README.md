@@ -2,7 +2,6 @@
  
 A hybrid machine learning system that scores insurance claims for fraud risk, paired with an analyst dashboard for reviewing flagged claims. The model combines an unsupervised anomaly detector (Isolation Forest) with a supervised classifier (XGBoost) through a stacking learner, so it can catch both known fraud patterns and unusual claims it has never seen before.
  
-> **Status:** Model pipeline is complete. The dashboard currently reads from `fraud-data.ts` (sample data) and is not yet wired to a live inference API. See [Limitations & Roadmap](#limitations--roadmap).
  
 ---
  
